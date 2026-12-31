@@ -21,7 +21,7 @@ Results will be printed to the console and saved to missingMigs.txt
 
 # Using the Output
 
-Create an import list of missing migs using the provided `participants-emample.csv` file as a template. Then under the Participants tab in OpenSlides, click on the Import button from the menu and select the CSV.
+Create an import list of missing migs using the provided `participants-example.csv` file as a template. Then under the Participants tab in OpenSlides, click on the Import button from the menu and select the CSV.
 
 When pasting the output, select the first first_name cell and Paste Special > Use text import dialog and ensure that the delimiter is set to Tab.
 
