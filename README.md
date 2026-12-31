@@ -21,8 +21,10 @@ Results will be printed to the console and saved to missingMigs.txt
 
 # Using the Output
 
-Create an import list of missing migs using the provided `participants-emample.csv` file as a template. Then under the Participants tab in OpenSlides, click on the Import button from the menu and select the CSV. Email all participants who have not yet been sent an OpenSlides invitation.
+Create an import list of missing migs using the provided `participants-emample.csv` file as a template. Then under the Participants tab in OpenSlides, click on the Import button from the menu and select the CSV.
 
 When pasting the output, select the first first_name cell and Paste Special > Use text import dialog and ensure that the delimiter is set to Tab.
 
 All participants should be given the Delegates group and have their is_active and is_physical_person values set to 1.
+
+Email all participants who have not yet been sent an OpenSlides invitation. Filter participants to those who have not received an email, then multiselect them and click on the Send Invitation button from the menu.
