@@ -2,11 +2,14 @@
 
 # Setup
 
-
 1. Add/Update migs_data.txt with the latest MIGS data from the HEX
-  * first name, last name, email with spaces between them on a single line for each member
+
+- Copy and paste first name, last name, email from the MIGS export.
+- There may be some clean up on some names to do before running the script.
+
 2. Add/Update participants_emails.txt with last meeting's OpenSlides participants emails
-  * email on a single line per member
+
+- Copy email from the OpenSlides participants export.
 
 # Running the script
 
