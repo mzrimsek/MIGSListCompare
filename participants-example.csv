@@ -1,0 +1,2 @@
+title,first_name,last_name,email,member_number,structure_level,groups,number,vote_weight,gender,pronoun,username,default_password,is_active,is_physical_person,is_present,locked_out,saml_id,home_committee,external,comment
+,"Max","Musterhuman","max@example.com","12345678","Berlin","Delegates","D001",,"diverse","they",,,"1","1",,,,,,
